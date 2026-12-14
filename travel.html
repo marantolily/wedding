@@ -515,11 +515,11 @@
         transform: none;
       }
     }
-  .site-menu { display:flex; gap:1.5rem; margin:0 auto 1.25rem; padding:.6rem 1.25rem; background:#031a28e8; border-radius:2rem; }
-.site-menu a { color:#eef8fc; font-size:1.1rem; text-decoration:none; }
+  .site-menu { display:flex; gap:1.5rem; margin:0 auto 1.25rem; padding:.6rem 1.25rem; background:rgba(255, 255, 255, 0.78); border-radius:2rem; }
+.site-menu a { color:#031a28; font-size:1.1rem; text-decoration:none; }
 .site-menu a:hover, .site-menu a[aria-current="page"] { text-decoration:underline; text-underline-offset:.3em; }
 .home-copy { color:#eef8fc; max-width:30rem; margin:1rem auto; padding:.85rem 1rem; background:#031a28e8; border-radius:.65rem; text-align:center; font-size:1.13rem; line-height:1.45; }
-.travel-panel { width:min(100%, 42rem); margin:1rem auto; padding:clamp(1.3rem,5vw,3rem); color:#eef8fc; background:#031a28ef; border:1px solid #baeefb80; border-radius:1rem; font-size:1.17rem; line-height:1.5; }
+.travel-panel { width:min(100%, 42rem); margin:1rem auto; padding:clamp(1.3rem,5vw,3rem); color:#031a28; background:rgba(255, 255, 255, 0.78); border:1px solid rgba(255, 255, 255, 0.6); border-radius:1rem; font-size:1.17rem; line-height:1.5; }
 .travel-panel h1 {
   font-family: 'Great Vibes', 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(3rem, 8vw, 4rem);
@@ -530,7 +530,19 @@
 .travel-panel h2 { margin:1.3rem 0 .3rem; font-size:1.6rem; font-weight:600; }
 .travel-panel p + p { margin-top:.65rem; }
 .travel-panel ul { list-style:none; }
+.activity-link {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+  font-weight: 400;
+}
+.activity-link:hover,
+.activity-link:focus-visible {
+  text-decoration: underline;
+  font-weight: 600;
+}
 </style>
+
   <script defer src="guest-visits.js"></script>
 </head>
 <body>
@@ -545,13 +557,13 @@
     <p>We’ve reserved all 13 rooms at a boutique hotel where wedding events will take place. We’ll also have a room block at a nearby hotel, but you’re welcome to stay anywhere on the island. Booking details to come.</p>
     <h2>Things to Do in Roatán</h2>
     <ul>
-        <li>🤿 Get Scuba Certified</li>
-        <li>🪸 Dive the Mesoamerican Reef</li>
-        <li>🪁 Kitesurfing</li>
-        <li>🐒 Zipline the Jungle Canopy</li>
-        <li>🏖️ Relax on the Beach</li>
-        <li>🎣 Charter a Fishing Boat</li>
-        <li>🍹 Try Local Baleadas &amp; Rum</li>
+        <li><a class="activity-link" href="https://www.sandybaydivers.com/" target="_blank" rel="noopener noreferrer">🤿 Get Scuba Certified</a></li>
+        <li><a class="activity-link" href="https://www.sandybaydivers.com/" target="_blank" rel="noopener noreferrer">🪸 Dive the Mesoamerican Reef</a></li>
+        <li><a class="activity-link" href="https://www.kitesurfroatan.com/" target="_blank" rel="noopener noreferrer">🪁 Kitesurfing</a></li>
+        <li><a class="activity-link" href="https://www.facebook.com/mayanjunglecanopy/" target="_blank" rel="noopener noreferrer">🐒 Zipline the Jungle Canopy</a></li>
+        <li><a class="activity-link" href="https://roatan.online/west-bay-roatan" target="_blank" rel="noopener noreferrer">🏖️ Relax on the Beach</a></li>
+        <li><a class="activity-link" href="https://fishingbooker.com/destinations/location/hn/roatan" target="_blank" rel="noopener noreferrer">🎣 Charter a Fishing Boat</a></li>
+        <li><a class="activity-link" href="https://roatan.online/roatan-rum-company" target="_blank" rel="noopener noreferrer">🍹 Try Local Baleadas &amp; Rum</a></li>
       </ul>
     <h2>More to come</h2>
     <p>We’ll share more details and send reminders as the wedding gets closer.</p>
