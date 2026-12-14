@@ -55,22 +55,31 @@
       text-transform: uppercase;
       border-radius: 2px;
     }
-    .home-link {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 10;
-      padding: max(16px, env(safe-area-inset-top)) 24px 0;
-      color: #ffffff;
-      text-decoration: underline;
-      font-size: 14px;
-      text-shadow: 0 1px 6px rgba(15, 77, 102, 0.65);
-    }
+.site-menu {
+  position: absolute;
+  top: max(24px, env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.6rem 1.25rem;
+  background: rgba(255, 255, 255, 0.78);
+  border-radius: 2rem;
+}
+.site-menu a {
+  color: #031a28;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+.site-menu a:hover,
+.site-menu a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
   </style>
 </head>
 <body>
-  <a class="home-link" href="/">Return to Home</a>
+  <nav class="site-menu" aria-label="Wedding website"><a href="index.html">Home</a><a href="travel.html">Travel</a></nav>
   <div class="card">
     <h1>Robert &amp; Lily's Wedding</h1>
     <p>April 15–22, 2028<br>Roatán, Honduras</p>
