@@ -10,6 +10,7 @@
   dialog.innerHTML = `<button type="button" class="physical-card-close" aria-label="Close mailing address form">×</button>
     <section class="physical-card-content">
       <h2 id="physical-card-title">Want a card in the mail?</h2>
+      <p class="physical-card-intro">It’s almost 2027, so we’re keeping things digital—but we know some of you love a little snail mail!</p>
       <p class="physical-card-intro">Leave your mailing details and we’ll send one your way.</p>
       <form>
         <label for="physical-card-name">Full name</label>
