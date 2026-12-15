@@ -32,3 +32,5 @@
   .physical-card-trigger{position:static;display:block;align-self:center;margin:1.25rem auto 0;flex-shrink:0;}
   .physical-card-trigger.physical-card-on-travel{display:none;}
 }
+
+@media(min-width:1051px){.physical-card-trigger{position:fixed;left:22px;bottom:22px;right:auto;top:auto;margin:0;z-index:90;}}

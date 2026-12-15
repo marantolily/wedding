@@ -28,7 +28,13 @@
     </section>`;
   document.body.append(trigger, dialog);
   const activities = document.getElementById('thingsToDo');
-  if (activities) activities.insertAdjacentElement('afterend', trigger);
+  const mobilePlacement = window.matchMedia('(max-width: 1050px)');
+  const placeTrigger = () => {
+    if (mobilePlacement.matches && activities) activities.insertAdjacentElement('afterend', trigger);
+    else document.body.append(trigger);
+  };
+  placeTrigger();
+  mobilePlacement.addEventListener('change', placeTrigger);
   if (location.pathname.endsWith('/travel.html')) trigger.classList.add('physical-card-on-travel');
   const form = dialog.querySelector('form');
   const content = dialog.querySelector('.physical-card-content');
