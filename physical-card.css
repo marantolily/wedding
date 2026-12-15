@@ -1,0 +1,28 @@
+.physical-card-trigger{position:fixed;left:22px;bottom:22px;z-index:90;border:1px solid rgba(255,255,255,.7);border-radius:28px;padding:13px 20px;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);color:#031a28;font:500 17px Georgia,serif;box-shadow:0 4px 22px #031a2826;cursor:pointer}.physical-card-trigger:hover{background:#fff}.physical-card-dialog{position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(460px,calc(100% - 32px));max-height:calc(100dvh - 40px);overflow:auto;border:1px solid #d8e9ed;border-radius:20px;padding:34px;background:#fff;color:#1a4a57;box-shadow:0 18px 80px #031a2840;font:16px/1.5 Georgia,serif}.physical-card-dialog::backdrop{background:#031a2873;backdrop-filter:blur(4px)}.physical-card-close{position:absolute;right:14px;top:10px;border:0;background:transparent;color:#1a4a57;font:28px Georgia,serif;cursor:pointer}.physical-card-dialog h2{font:500 29px/1.2 'Cormorant Garamond',Georgia,serif;margin:0 20px 10px 0}.physical-card-intro{color:#527580;margin:0 0 22px}.physical-card-dialog label{display:block;margin:15px 0 6px;font-size:15px}.physical-card-dialog input,.physical-card-dialog textarea{box-sizing:border-box;width:100%;border:1px solid #b8cfd6;border-radius:8px;padding:11px 12px;background:#f9fcfd;color:#031a28;font:16px/1.5 Georgia,serif}.physical-card-dialog textarea{min-height:116px;resize:vertical}.physical-card-dialog :focus-visible{outline:2px solid #2d6b7d;outline-offset:3px}.physical-card-hint{font-size:13px;color:#527580;margin:6px 0 20px}.physical-card-submit{width:100%;padding:13px 18px;background:#1a4a57;color:white;border:0;border-radius:8px;font:500 16px Georgia,serif;cursor:pointer}.physical-card-submit:disabled{opacity:.6;cursor:wait}.physical-card-error{color:#973c38;font-size:14px}.physical-card-success{text-align:center;padding:28px 0 14px}.physical-card-success h2{margin:0 0 12px}.physical-card-success p{margin:0;color:#527580}.physical-card-preview{font-size:12px;color:#527580;margin:14px 0 0}.physical-card-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}@media(max-width:520px){.physical-card-trigger{left:14px;bottom:max(14px,env(safe-area-inset-bottom));padding:11px 15px;font-size:14px}.physical-card-dialog{padding:28px 22px}.physical-card-dialog h2{font-size:26px}}
+
+/* Keep each dialog state centered independently of the page layout. */
+.physical-card-dialog{inset:auto;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;height:fit-content;background:rgba(255,255,255,.78);backdrop-filter:blur(16px);color:#031a28;font-family:inherit;font-size:1.1rem;}
+.physical-card-dialog h2{font-family:inherit;font-size:1.1rem;font-weight:500;line-height:1.4;text-align:center;margin:0 16px 12px;}
+.physical-card-intro,.physical-card-dialog label,.physical-card-dialog input,.physical-card-dialog textarea,.physical-card-hint,.physical-card-submit,.physical-card-success p{font-family:inherit;font-size:1.1rem;}
+.physical-card-intro{text-align:center;}.physical-card-submit{background:#0061C7;color:#eef8fc;}.physical-card-trigger{background:rgba(255,255,255,.78);font-family:inherit;font-size:1.1rem;}
+.physical-card-success{padding:18px 0;}.physical-card-check{display:block;width:62px;height:62px;margin:0 auto 20px;fill:none;stroke:#0061C7;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+.physical-card-success:not([hidden]) .physical-card-check circle{stroke-dasharray:151;stroke-dashoffset:151;animation:physical-card-draw .5s ease-out forwards;}
+.physical-card-success:not([hidden]) .physical-card-check path{stroke-dasharray:40;stroke-dashoffset:40;animation:physical-card-draw .35s .4s ease-out forwards;}
+@keyframes physical-card-draw{to{stroke-dashoffset:0;}}
+@media(prefers-reduced-motion:reduce){.physical-card-success:not([hidden]) .physical-card-check circle,.physical-card-success:not([hidden]) .physical-card-check path{animation:none;stroke-dashoffset:0;}}
+
+.physical-card-content h2{font-family:'Great Vibes','Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:400;line-height:1.25;margin:0 12px 14px;}
+.physical-card-submit{margin-top:20px;}
+@media(max-width:520px){.physical-card-content h2{font-size:31px;}}
+
+/* Compact mailing form fields and vertical spacing. */
+.physical-card-dialog{padding:28px;}
+.physical-card-intro{margin-bottom:14px;}
+.physical-card-dialog label{margin:10px 0 4px;}
+.physical-card-dialog input,.physical-card-dialog textarea{padding:7px 10px;line-height:1.35;}
+.physical-card-dialog textarea{min-height:88px;height:88px;}
+.physical-card-submit{margin-top:14px;padding:10px 16px;}
+.physical-card-preview{margin-top:10px;}
+@media(max-width:520px){.physical-card-dialog{padding:24px 22px;}}
+
+.physical-card-trigger{padding:.6rem 1.25rem;border-radius:2rem;}
