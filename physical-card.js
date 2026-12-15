@@ -27,6 +27,9 @@
       <svg class="physical-card-check" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="24"/><path d="M16 28l8 8 16-17"/></svg><h2>You’re on the list!</h2><p>We’ll mail your card to this address.</p>
     </section>`;
   document.body.append(trigger, dialog);
+  const activities = document.getElementById('thingsToDo');
+  if (activities) activities.insertAdjacentElement('afterend', trigger);
+  if (location.pathname.endsWith('/travel.html')) trigger.classList.add('physical-card-on-travel');
   const form = dialog.querySelector('form');
   const content = dialog.querySelector('.physical-card-content');
   const success = dialog.querySelector('.physical-card-success');

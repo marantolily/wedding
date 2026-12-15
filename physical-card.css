@@ -26,3 +26,9 @@
 @media(max-width:520px){.physical-card-dialog{padding:24px 22px;}}
 
 .physical-card-trigger{padding:.6rem 1.25rem;border-radius:2rem;}
+
+/* Match the existing stacked Home layout on smaller screens. */
+@media(max-width:1050px){
+  .physical-card-trigger{position:static;display:block;align-self:center;margin:1.25rem auto 0;flex-shrink:0;}
+  .physical-card-trigger.physical-card-on-travel{display:none;}
+}
